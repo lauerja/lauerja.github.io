@@ -1,0 +1,84 @@
+# RESEARCH PROJECTS
+# Each project shows on the Research page (in this order) and, if `featured: true`,
+# as a card under "Highlighted research" on the home page.
+#   summary: short text for the home-page card
+#   more:    longer text for the Research page (Markdown allowed)
+#   papers:  buttons on the Research page. Leave out `url` for papers that aren't public yet.
+#   image:   1200 x 800 px photo in assets/images/research/
+#
+# DRAFT TEXT: James, please check every summary/more paragraph and caption.
+
+- title: "Frontal dynamics and carbon export in the Chukchi Sea"
+  featured: true
+  link: https://doi.org/10.1029/2025JC023507
+  image: /assets/images/research/frontal-export.jpg
+  alt: "Researchers in orange float coats on the deck of R/V Sikuliaq during a trap recovery"
+  caption: "Trap recovery aboard R/V Sikuliaq, Chukchi Sea (2023)"
+  summary: >-
+    Particle interceptor traps deployed in the Chukchi Sea show that a water mass front
+    enhanced the export of ice algae and phytoplankton out of the surface ocean.
+  more: |
+    How much of the organic carbon produced by Arctic phytoplankton and ice algae sinks out of
+    the surface ocean depends on where and when it is produced. During the 2023 *Sikuliaq* cruise,
+    we deployed particle interceptor traps across the Chukchi Sea and found that export of ice algae
+    and phytoplankton was enhanced by frontal dynamics at a water mass front.
+
+    The trap data are archived in the Stanford Digital Repository, and the analysis code is on
+    [GitHub](https://github.com/lauerja) and Zenodo.
+  papers:
+    - label: "Lauer et al. (2026) JGR: Oceans"
+      url: https://doi.org/10.1029/2025JC023507
+
+- title: "Hydrothermal iron and phytoplankton over the Australian-Antarctic Ridge"
+  featured: true
+  image: /assets/images/research/fe-incubations.jpg
+  alt: "Three scientists in orange coats look out at sea ice and a tabular iceberg from the deck of an icebreaker"
+  caption: "RVIB Nathaniel B. Palmer, Southern Ocean (2025)"
+  summary: >-
+    Trace-metal clean incubations show that adding hydrothermally influenced subsurface water
+    relieves iron limitation of phytoplankton in surface waters over the Australian-Antarctic Ridge.
+  more: |
+    Large phytoplankton blooms form over the Australian-Antarctic Ridge, in waters where iron
+    usually limits growth. Aboard the RVIB *Nathaniel B. Palmer* (2024–2025), I ran trace-metal
+    clean incubation experiments that added hydrothermally influenced subsurface water to surface
+    phytoplankton communities. The added water relieved iron limitation, pointing to hydrothermal
+    iron as a source that can fuel these blooms.
+  papers:
+    - label: "Lauer et al. (in prep)"
+    - label: "Ocean Sciences Meeting poster (2026)"
+
+- title: "Phytoplankton community composition in polar seas"
+  featured: true
+  image: /assets/images/research/community-composition.jpg
+  alt: "A researcher looks through a microscope in a ship's lab while a colleague in a hard hat watches"
+  caption: "Shipboard lab, R/V Sikuliaq (2023)"
+  summary: >-
+    Using image-based taxonomy, we describe which phytoplankton make up the communities of the
+    Chukchi and northern Bering Seas and the northwest Ross Sea.
+  more: |
+    Which phytoplankton dominate a community shapes how much carbon it fixes and how much of that
+    carbon sinks. I use imaging (PlanktoScope) and machine-assisted classification (EcoTaxa) to
+    describe microalgal communities in the Chukchi and northern Bering Seas and in the northwest
+    Ross Sea.
+  papers:
+    - label: "Arrigo et al. (submitted) Elementa"
+    - label: "Lauer et al. (in prep)"
+
+- title: "Under-ice phytoplankton blooms in the Chukchi Sea"
+  featured: false
+  link: https://doi.org/10.1029/2025JC023528
+  image: /assets/images/research/under-ice-bloom.jpg
+  alt: "Aerial view of a research vessel moored in sea ice, with scientists working on the ice beside it"
+  caption: "R/V Sikuliaq in sea ice, Chukchi Sea (2023)"
+  summary: >-
+    An extensive phytoplankton bloom grew beneath the sea ice of the Chukchi Sea. I contributed
+    export flux and community composition data to studies of how it developed.
+  more: |
+    Phytoplankton can bloom beneath Arctic sea ice before it melts. Led by Claudette Proctor, these
+    studies follow the development of an extensive under-ice bloom in the Chukchi Sea and compare how
+    under-ice and open-water phytoplankton acclimate to light. I contributed export flux and
+    community composition data.
+  papers:
+    - label: "Proctor et al. (2026) JGR: Oceans"
+      url: https://doi.org/10.1029/2025JC023528
+    - label: "Proctor et al. (submitted) L&O"

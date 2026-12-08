@@ -1,117 +1,41 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
+# Site settings. Jekyll does not reload this file automatically:
+# restart `bundle exec jekyll serve` after editing it.
 title: "James Lauer"
-email: lauerja@stanford.edu
-description: >- # this means to ignore newlines until "baseurl:"
-  Ph.D. Candidate in Earth System Science at Stanford University,
-  studying polar ocean biogeochemistry in the Arrigo Lab.
-github_username: lauerja
-minimal_mistakes_skin: default
-search: true
+description: >-
+  James Lauer is a Ph.D. candidate in Earth System Science at Stanford University
+  who studies phytoplankton, iron limitation, and carbon export in polar oceans.
+author: "James Lauer"
+url: "https://lauerja.github.io"
+baseurl: ""
 
-# Build settings
+# Shown as "lauerja [at] stanford [dot] edu" to slow down spam bots
+email_display: "lauerja [at] stanford [dot] edu"
+cv_pdf: /assets/JamesLauerCV.pdf
+
+# Footer links (edit here, they appear on every page)
+links:
+  - label: "ORCID"
+    url: "https://orcid.org/0000-0001-9391-2241"
+  - label: "GitHub"
+    url: "https://github.com/lauerja"
+  - label: "LinkedIn"
+    url: "https://www.linkedin.com/in/james-lauer-684415151/"
+
 markdown: kramdown
-remote_theme: mmistakes/minimal-mistakes
-# Outputting
-permalink: /:categories/:title/
-paginate: 5 # amount of posts to show
-paginate_path: /page:num/
-timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+plugins:
+  - jekyll-sitemap
 
 include:
   - _pages
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
-
-# Plugins (previously gems:)
-plugins:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-  - jekyll-include-cache
-
-author:
-  name    : "James Lauer"
-  avatar  : "/assets/images/bio-photo_small.jpeg"
-  bio     : "Ph.D. Candidate, Earth System Science, Stanford University"
-  location: "Stanford, CA"
-  links:
-    - label: "Email"
-      icon: "fas fa-fw fa-envelope"
-      url: "mailto:lauerja@stanford.edu"
-    - label: "ORCID"
-      icon: "fab fa-fw fa-orcid"
-      url: "https://orcid.org/0000-0001-9391-2241"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/lauerja"
-    - label: "LinkedIn"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/james-lauer-684415151/"
-
-footer:
-  links:
-    - label: "Email"
-      icon: "fas fa-fw fa-envelope"
-      url: "mailto:lauerja@stanford.edu"
-    - label: "ORCID"
-      icon: "fab fa-fw fa-orcid"
-      url: "https://orcid.org/0000-0001-9391-2241"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/lauerja"
-    - label: "LinkedIn"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/james-lauer-684415151/"
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
 
 defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: true
-      share: true
-      related: true
-  # _pages
   - scope:
       path: "_pages"
-      type: pages
     values:
-      layout: single
-      author_profile: true
-
-category_archive:
-  type: liquid
-  path: /categories/
-tag_archive:
-  type: liquid
-  path: /tags/
+      layout: page

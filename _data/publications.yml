@@ -1,0 +1,101 @@
+# PUBLICATIONS AND PRESENTATIONS
+# Newest first in every list. "Lauer, J. A." is bolded automatically.
+# When a paper is published: move it from `submitted` to the top of `published` and add its doi.
+#   note: optional text shown after the entry (e.g. "*Equal contribution")
+
+published:
+  - authors: "Lauer, J. A., Van Dijken, G. L., Mills, M. M., Pickart, R. S., Arlen, L., Lim, S. M., Li, E., Payne, C. M., Proctor, C., Zhong, G., Prakash, M., Michel, C., Arrigo, K. R."
+    year: 2026
+    title: "Particle Interceptor Trap Deployments Demonstrate Enhanced Export Driven by Frontal Dynamics in the Chukchi Sea"
+    venue: "Journal of Geophysical Research: Oceans"
+    doi: "10.1029/2025JC023507"
+  - authors: "Proctor, C., Mills, M. M., Van Dijken, G. L., Lauer, J. A., Lim, S. M., Palm, A., Payne, C. M., Pickart, R. S., Mordy, C. W., Li, E., Prakash, M., Arrigo, K. R."
+    year: 2026
+    title: "Evolution of an Extensive Under-Ice Phytoplankton Bloom in the Chukchi Sea"
+    venue: "Journal of Geophysical Research: Oceans"
+    doi: "10.1029/2025JC023528"
+  - authors: "Baker, D. J.*, Lauer, J. A.*, Ortega, A., Jackrel, S. L., Denef, V. J."
+    year: 2022
+    title: "Effects of Phycosphere Bacteria on Their Algal Host Are Host Species-Specific and Not Phylogenetically Conserved"
+    venue: "Microorganisms"
+    doi: "10.3390/microorganisms11010062"
+    note: "*Equal contribution"
+  - authors: "Lempart, J., Tse, E., Lauer, J. A., Ivanova, M. I., Sutter, A., Yoo, N., Huettemann, P., Southworth, D., Jakob, U."
+    year: 2019
+    title: "Mechanistic Insights into the Protective Roles of Polyphosphate Against Amyloid Cytotoxicity"
+    venue: "Life Science Alliance"
+    doi: "10.26508/lsa.201900486"
+
+submitted:
+  - authors: "Arrigo, K. R., Lauer, J. A., Palm, A., Li, E., Lim, S. M., Mills, M. M., Proctor, C., Van Dijken, G. L., Prakash, M."
+    status: "Submitted"
+    title: "Composition of Microalgal Communities in the Chukchi and Northern Bering Sea"
+    venue: "Elementa"
+  - authors: "Proctor, C., Mills, M. M., Payne, C. M., Lauer, J. A., Mordy, C. W., Van Dijken, G. L., Arrigo, K. R."
+    status: "Submitted"
+    title: "Photoacclimation Strategies of Under-Ice and Open Water Phytoplankton in the Chukchi Sea"
+    venue: "Limnology and Oceanography"
+
+in_prep:
+  - authors: "Lauer, J. A., Monreal, P. J., Mills, M. M., Barrett, P. A., Buck, N. J., Davis, J. E., Van Dijken, G. L., Baumberger, T., Bundy, R. M., Resing, J. A., Arrigo, K. R."
+    title: "Addition of Hydrothermally-Influenced Subsurface Water Relieves Fe-Limitation in Surface Waters of the Australian-Antarctic Ridge"
+  - authors: "Lauer, J. A., Van Dijken, G. L., Baumberger, T., Bundy, R. M., Resing, J. A., Arrigo, K. R."
+    title: "Phytoplankton Community Composition in the Northwest Ross Sea"
+
+seminars:
+  - authors: "Lauer, J. A., Van Dijken, G. L., Mills, M. M., Pickart, R. S., Arlen, L., Lim, S. M., Proctor, C., Payne, C. M., Zhong, G., Arrigo, K. R."
+    title: "Water Mass Front Drives Enhanced Export in the Chukchi Sea"
+    where: "Invited seminar, Stanford University"
+    date: "Apr. 2024"
+  - authors: "Lauer, J. A., Van Dijken, G. L., Mills, M. M., Arlen, L., Proctor, C., Arrigo, K. R."
+    title: "ToTS Cruise 2023: Measuring Export in the Chukchi Sea"
+    where: "Invited seminar, Stanford University"
+    date: "Aug. 2023"
+
+posters:
+  - authors: "Lauer, J. A., Mills, M. M., Monreal, P. J., Barrett, P. A., Buck, N. J., Davis, J. E., Van Dijken, G. L., Jenness, S. E., Walker, S., Baumberger, T., Bundy, R. M., Resing, J. A., Arrigo, K. R."
+    title: "Addition of Hydrothermally-Influenced Subsurface Water Relieves Fe-Limitation in Surface Waters of the Australian-Antarctic Ridge"
+    where: "Ocean Sciences Meeting, Glasgow, Scotland"
+    date: "Feb. 2026"
+  - authors: "Lauer, J. A., Van Dijken, G. L., Mills, M. M., Arlen, L., Zhong, G., Arrigo, K. R."
+    title: "Sediment Trap Deployments Demonstrate Enhanced Export Driven by Water Mass Front"
+    where: "Gordon Research Conference: Polar Marine Science, Lucca, Italy"
+    date: "Mar. 2025"
+  - authors: "Lauer, J. A., Van Dijken, G. L., Mills, M. M., Arlen, L., Zhong, G., Arrigo, K. R."
+    title: "Export Flux of Ice Algae and Phytoplankton in the Chukchi Sea"
+    where: "Ocean Sciences Meeting, New Orleans, LA"
+    date: "Feb. 2024"
+  - authors: "Arrigo, K. R., Prakash, M., Mills, M. M., Van Dijken, G. L., Payne, C. M., Lim, S. M., Proctor, C., Lauer, J. A."
+    title: "The Tale of Three Systems: Fate of Primary Production in the Chukchi Sea"
+    where: "Gordon Research Conference: Polar Marine Science, Ventura, CA"
+    date: "Mar. 2023"
+  - authors: "Lauer, J. A., Baker, D. J., Ortega, A., Schmidt, K. C., Jackrel, S. L., Denef, V. J."
+    title: "Investigating the Growth Effects of Phycosphere-Associated Bacteria on Freshwater Algal Hosts"
+    where: "ASM World Microbe Forum, Virtual"
+    date: "June 2021"
+  - authors: "Lauer, J. A., Baker, D. J., Ortega, A., Schmidt, K. C., Jackrel, S. L., Denef, V. J."
+    title: "Investigating the Growth Effects of Phycosphere-Associated Bacteria on Freshwater Algal Hosts"
+    where: "ASM Microbe Online, Virtual"
+    date: "June 2020"
+  - authors: "Lauer, J. A., Lempart, J., Jakob, U."
+    title: "The Role of Polyphosphate in Neurodegeneration"
+    where: "Undergraduate Research Opportunity Program Symposium, Ann Arbor, MI"
+    date: "Apr. 2018"
+
+# DATASETS & CODE: add `url` values (DOIs) and they become links.
+datasets:
+  - year: 2026
+    title: "Particle interceptor trap data, Chukchi Sea (2023)"
+    where: "Stanford Digital Repository"
+    paper: "Lauer et al. (2026), JGR: Oceans"
+    url: "https://doi.org/10.25740/fy250ym8098"
+  - year: 2026
+    title: "Analysis code for Lauer et al. (2026)"
+    where: "GitHub and Zenodo"
+    paper: "Lauer et al. (2026), JGR: Oceans"
+    url: "https://doi.org/10.5281/zenodo.18166121"
+  - year: 2026
+    title: "Analysis code for Arrigo et al. (2026)"
+    where: "GitHub and Zenodo"
+    paper: "Arrigo et al. (2026), Elementa (Submitted)"
+    url: "https://doi.org/10.5281/zenodo.24759498"

@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<section id="about">
+	<h2 class="sr-only">About</h2>
+	<div class="about">
+		<img src="{{ page.photo | relative_url }}" width="597" height="597" alt="{{ page.photo_alt | escape }}" fetchpriority="high">
+		<div class="bio">
+			{{ content }}
+			<p class="contact">{% if page.pronouns %}{{ page.pronouns }}<span aria-hidden="true"> · </span>{% endif %}<span class="nowrap">{{ site.email_display }}</span><span aria-hidden="true"> · </span><a href="{{ site.cv_pdf | relative_url }}" target="_blank" rel="noopener">CV (PDF)<span class="sr-only"> (opens in a new tab)</span></a></p>
+		</div>
+	</div>
+</section>
+
+<section>
+	<h2 class="sec">Highlighted research</h2>
+	<div class="cards">
+		{% for project in site.data.research %}{% if project.featured %}
+		{% include project.html project=project %}
+		{% endif %}{% endfor %}
+	</div>
+	<div class="actions"><a class="btn outline" href="{{ '/research/' | relative_url }}">See all research →</a></div>
+</section>

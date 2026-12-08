@@ -1,0 +1,25 @@
+{% comment %}
+	One research project, drawn from _data/research.yml.
+	Shows as a card on the home page (inside .cards) and as a full-width row on the
+	Research page (inside .rows). The CSS decides which text is visible where.
+{% endcomment %}
+{% assign p = include.project %}
+<article class="project">
+	<figure class="photo">
+		<img src="{{ p.image | relative_url }}" width="1200" height="800" alt="{{ p.alt | escape }}" loading="lazy">
+		{% if p.caption %}<figcaption>{{ p.caption }}</figcaption>{% endif %}
+	</figure>
+	<div>
+		<h3>{% if p.link %}<a href="{{ p.link }}" target="_blank" rel="noopener">{{ p.title }}<span class="sr-only"> (opens in a new tab)</span></a>{% else %}{{ p.title }}{% endif %}</h3>
+		<p class="summary">{{ p.summary }}</p>
+		<div class="more">{{ p.more | markdownify }}</div>
+		{% if p.papers %}
+		<div class="paper-row">
+			{% for paper in p.papers %}
+			{% if paper.url %}<a class="paper-btn" href="{{ paper.url }}" target="_blank" rel="noopener">{{ paper.label }} <span aria-hidden="true">→</span><span class="sr-only"> (opens in a new tab)</span></a>
+			{% else %}<span class="paper-btn muted">{{ paper.label }}</span>{% endif %}
+			{% endfor %}
+		</div>
+		{% endif %}
+	</div>
+</article>

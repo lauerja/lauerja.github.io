@@ -1,9 +1,15 @@
+# Main menu, in order. `external: true` opens the link in a new tab.
 main:
   - title: "About"
     url: /
+  - title: "Research"
+    url: /research/
   - title: "Publications"
     url: /publications/
-  - title: "CV"
-    url: /cv/
+  - title: "Datasets & Code"
+    url: /publications/#datasets
   - title: "Teaching"
     url: /teaching/
+  - title: "CV"
+    url: /assets/JamesLauerCV.pdf
+    external: true

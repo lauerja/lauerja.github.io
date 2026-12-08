@@ -1,0 +1,60 @@
+---
+layout: default
+permalink: /publications/
+title: "Publications"
+description: "Publications, presentations, datasets, and code by James Lauer."
+---
+{% comment %}
+	All entries live in _data/publications.yml. Edit that file, not this one.
+{% endcomment %}
+{% assign pubs = site.data.publications %}
+<div class="page-title"><h1>Publications</h1></div>
+<p class="page-note">See my <a href="https://orcid.org/0000-0001-9391-2241" target="_blank" rel="noopener">ORCID profile<span class="sr-only"> (opens in a new tab)</span></a> or <a href="{{ site.cv_pdf | relative_url }}" target="_blank" rel="noopener">CV<span class="sr-only"> (opens in a new tab)</span></a> for a complete record.</p>
+
+<section>
+	<h2 class="sec">Peer-Reviewed Publications</h2>
+	<ol class="pubs numbered" reversed>
+		{% for p in pubs.published %}
+		<li>{% include authors.html list=p.authors %} ({{ p.year }}). {{ p.title }}. <span class="venue">{{ p.venue }}</span>.{% if p.doi %} <a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">{{ p.doi }}<span class="sr-only"> (opens in a new tab)</span></a>{% endif %}{% if p.note %} <span class="note">{{ p.note }}</span>{% endif %}</li>
+		{% endfor %}
+	</ol>
+</section>
+
+<section>
+	<h2 class="sec">Submitted and In Preparation</h2>
+	<ul class="pubs">
+		{% for p in pubs.submitted %}
+		<li>{% include authors.html list=p.authors %} ({{ p.status }}). {{ p.title }}. <span class="venue">{{ p.venue }}</span>.</li>
+		{% endfor %}
+		{% for p in pubs.in_prep %}
+		<li>{% include authors.html list=p.authors %} (In preparation). {{ p.title }}.</li>
+		{% endfor %}
+	</ul>
+</section>
+
+<section>
+	<h2 class="sec">Presentations</h2>
+	<h3 class="sub">Invited Seminars</h3>
+	<ul class="pubs">
+		{% for p in pubs.seminars %}
+		<li>{% include authors.html list=p.authors %} {{ p.title }}. <span class="note">{{ p.where }}, {{ p.date }}.</span></li>
+		{% endfor %}
+	</ul>
+	<h3 class="sub">Posters</h3>
+	<ul class="pubs">
+		{% for p in pubs.posters %}
+		<li>{% include authors.html list=p.authors %} {{ p.title }}. <span class="note">{{ p.where }}, {{ p.date }}.</span></li>
+		{% endfor %}
+	</ul>
+</section>
+
+<section id="datasets">
+	<h2 class="sec">Datasets &amp; Code</h2>
+	<ul class="list">
+		{% for d in pubs.datasets %}
+		<li><span class="when">{{ d.year }}</span><span>{% if d.url and d.url != "" %}<a href="{{ d.url }}" target="_blank" rel="noopener">{{ d.title }}<span class="sr-only"> (opens in a new tab)</span></a>{% else %}{{ d.title }}{% endif %}
+			<span class="sub">{{ d.where }}{% if d.paper %} · {{ d.paper }}{% endif %}</span></span></li>
+		{% endfor %}
+	</ul>
+	<p class="page-note">More code on <a href="https://github.com/lauerja" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+</section>

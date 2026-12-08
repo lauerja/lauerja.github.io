@@ -1,0 +1,35 @@
+---
+layout: default
+permalink: /research/
+title: "Research"
+description: "Research by James Lauer on carbon export, iron limitation, and phytoplankton communities in the Arctic and Southern Oceans."
+---
+{% comment %}
+	Projects come from _data/research.yml. Skills are listed below: edit them here.
+{% endcomment %}
+<div class="page-title"><h1>Research</h1></div>
+
+<section>
+	<h2 class="sr-only">Projects</h2>
+	<div class="rows">
+		{% for project in site.data.research %}
+		{% include project.html project=project %}
+		{% endfor %}
+	</div>
+</section>
+
+<section id="skills">
+	<h2 class="sec">Methods &amp; Skills</h2>
+	<dl class="skills">
+		<dt>Satellite data</dt>
+		<dd>Ocean color (PACE/OCI, MODIS-Aqua, SeaWiFS, Sentinel-3 OLCI, VIIRS), sea surface temperature (AVHRR, OISST, GHRSST MUR), sea ice concentration and imagery (SSM/I, AMSR-E/AMSR2, SAR), lidar backscatter (CALIPSO/CALIOP)</dd>
+		<dt>Satellite data processing</dt>
+		<dd>Reprojection and regridding, mosaicking, calibration/validation, satellite–in situ matchups, multi-sensor collocation, NASA Earthdata Search and Harmony subsetting, geospatial Python (xarray, rasterio, cartopy, dask), SeaDAS/SNAP</dd>
+		<dt>Field</dt>
+		<dd>CTD operations, productivity and biomass measurements, nutrient measurements, trace-metal clean water sampling and incubations, gas sampling, instrument deployment and recovery, sediment traps, sediment cores</dd>
+		<dt>Laboratory</dt>
+		<dd>Phytoplankton culture, bacterial culture, cell culture, microscopy and imaging, trace-metal clean protocols, BSL-2 protocols, DNA extraction, PCR, qPCR, solid phase extraction</dd>
+		<dt>Programming &amp; computing</dt>
+		<dd>Python, R, Fortran, Git/GitHub, LaTeX, HPC/parallel computing, ImageJ, EcoTaxa, reproducible research workflows</dd>
+	</dl>
+</section>
