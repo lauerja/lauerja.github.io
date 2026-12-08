@@ -11,11 +11,11 @@ I use a combination of satellite remote sensing and field work to examine the dr
 
 Before Stanford, I earned a B.S. in Biochemistry and Environment at the University of Michigan, where I used culture experiments and molecular methods to study algal-bacterial interactions and harmful algal blooms in the Denef Lab.
 
-I'm expected to graduate in Summer 2027.
+I'm expected to graduate in Spring 2027.
 
 ### Elsewhere on this site
 
-- **[Publications](/publications/)** — peer-reviewed papers, manuscripts in preparation, and conference presentations.
+- **[Publications](/publications/)** — peer-reviewed papers, submitted manuscripts and manuscripts in preparation, and conference presentations.
 - **[CV](/cv/)** — full academic CV, with a downloadable PDF.
 - **[Teaching](/teaching/)** — courses, pedagogical training, and mentoring.
 

@@ -10,7 +10,7 @@ author_profile: true
 ## Education
 
 **Stanford University** — Ph.D. Earth System Science <span style="float:right">2022 – Present</span>
-Advisor: Kevin Arrigo · Expected Graduation: Summer 2027
+Advisor: Kevin Arrigo · Expected Graduation: Spring 2027
 
 **University of Michigan** — B.S. Biochemistry and Environment (PitE), Specialization in Microbial Ecology <span style="float:right">2017 – 2021</span>
 High Honors and High Distinction
@@ -32,7 +32,7 @@ High Honors and High Distinction
 ## Field Experience
 
 **Oceanographic Cruise, RVIB *Nathaniel B. Palmer*** — Pacific Sector, Southern Ocean and Northwest Ross Sea (53 days) <span style="float:right">Dec. 2024 – Feb. 2025</span>
-Role: Graduate Student Researcher & Night Shift Biology Team Lead
+Role: Graduate Student Researcher & Night Shift Science Lead
 - Trace-metal clean sampling, trace-metal clean incubations, CTD surveys, water sampling (macronutrients, chlorophyll *a*, particulate organic carbon and nitrogen, environmental DNA), cell imaging (PlanktoScope), photophysiology (LabSTAF)
 
 **Oceanographic Cruise, R/V *Sikuliaq*** — Chukchi Sea, Arctic Ocean (45 days) <span style="float:right">Jun. – Jul. 2023</span>
@@ -53,11 +53,13 @@ See the full [Teaching](/teaching/) page for courses, pedagogical development, a
 - **Stanford Doerr School Graduate Student Advisory Council (GSAC)** — Co-Chair (2025–2026), Department Representative (2022–2025)
 - **Stanford Doerr School of Sustainability Research Review** — Lead Organizer (2025), Organizing Committee (2024, 2026)
 - **ESSCapades Student Seminar Series** — Organizer (2024–2026)
+- **Doerr School Office of Access, Belonging, and Inclusion** — Recruitment Ambassador (2025–2026)
 
 ## Honors & Awards
 
 - Earth System Science Excellence in Community Award (2025)
-- Phi Beta Kappa Honors Society (2021)
+- Antarctic Service Medal (2025)
+- Phi Beta Kappa (2021)
 - Royal Society of Chemistry Award (2021)
 - University of Michigan James B. Angell Scholar (2020–2021)
 - Bader Family Scholarship (2017–2021)
@@ -71,11 +73,11 @@ See the full [Teaching](/teaching/) page for courses, pedagogical development, a
 
 **Satellite Data Processing:** Reprojection and regridding, mosaicking, calibration/validation, satellite-in situ matchups, multi-sensor collocation, NASA Earthdata Search and Harmony subsetting, geospatial Python (xarray, rasterio, cartopy, dask), SeaDAS/SNAP
 
-**Field:** CTD operations, productivity and biomass measurements, nutrient measurements, trace-metal clean water sampling and incubations, instrument deployment and recovery, sediment traps, sediment cores, high-latitude oceanography
+**Field:** CTD operations, productivity and biomass measurements, nutrient measurements, trace-metal clean water sampling and incubations, gas sampling, instrument deployment and recovery, sediment traps, sediment cores
 
 **Laboratory:** Phytoplankton culture, bacterial culture, cell culture, microscopy and imaging, trace-metal clean protocols, BSL-2 protocols, DNA extraction, PCR, qPCR, solid phase extraction
 
-**Programming & Computing:** Python, R, Fortran, Mothur (basic), Git/GitHub, LaTeX, HPC/parallel computing, ImageJ, EcoTaxa, reproducible research workflows
+**Programming & Computing:** Python, R, Fortran, Git/GitHub, LaTeX, HPC/parallel computing, ImageJ, EcoTaxa, reproducible research workflows
 
 ---
 

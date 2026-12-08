@@ -10,17 +10,25 @@ header:
 
 ## Published
 
-1. **Lauer, J. A.**, Van Dijken, G. L., Mills, M. M., Pickart, R. S., Arlen, L., Lim, S. M., Li, E., Payne, C. M., Proctor, C., Zhong, G., Michel, C., Prakash, M., Arrigo, K. R. (2026). "Sediment Trap Deployments Demonstrate Enhanced Export Driven by Frontal Dynamics in the Chukchi Sea". *In Press at Journal of Geophysical Research: Oceans.* doi: [10.1029/2025JC023507](https://doi.org/10.1029/2025JC023507)
+1. **Lauer, J. A.**, Van Dijken, G. L., Mills, M. M., Pickart, R. S., Arlen, L., Lim, S. M., Li, E., Payne, C. M., Proctor, C., Zhong, G., Prakash, M., Michel, C., Arrigo, K. R. (2026). "Particle Interceptor Trap Deployments Demonstrate Enhanced Export Driven by Frontal Dynamics in the Chukchi Sea". *Journal of Geophysical Research: Oceans.* doi: [10.1029/2025JC023507](https://doi.org/10.1029/2025JC023507)
 
-2. Proctor, C., Mills, M. M., Van Dijken, G. L., **Lauer, J. A.**, Lim, S. M., Palm, A., Payne, C. M., Pickart, R. S., Mordy, C. W., Li, E., Prakash, M., Arrigo, K. R. (2026). "Evolution of an Extensive Under-Ice Phytoplankton Bloom in the Chukchi Sea". *In Press at Journal of Geophysical Research: Oceans.* doi: [10.1029/2025JC023528](https://doi.org/10.1029/2025JC023528)
+2. Proctor, C., Mills, M. M., Van Dijken, G. L., **Lauer, J. A.**, Lim, S. M., Palm, A., Payne, C. M., Pickart, R. S., Mordy, C. W., Li, E., Prakash, M., Arrigo, K. R. (2026). "Evolution of an Extensive Under-Ice Phytoplankton Bloom in the Chukchi Sea". *Journal of Geophysical Research: Oceans.* doi: [10.1029/2025JC023528](https://doi.org/10.1029/2025JC023528)
 
 3. Baker, D. J.\*, **Lauer, J. A.**\*, Ortega, A., Jackrel, S. L., Denef, V. J. (2022). "Effects of Phycosphere Bacteria on Their Algal Host Are Host Species-Specific and Not Phylogenetically Conserved". *Microorganisms.* doi: [10.3390/microorganisms11010062](https://doi.org/10.3390/microorganisms11010062)
 
 4. Lempart, J., Tse, E., **Lauer, J. A.**, Ivanova, M. I., Sutter, A., Yoo, N., Huettemann, P., Southworth, D., Jakob, U. (2019). "Mechanistic insights into the protective roles of polyphosphate against amyloid cytotoxicity". *Life Science Alliance.* doi: [10.26508/lsa.201900486](https://doi.org/10.26508/lsa.201900486)
 
+## Submitted
+
+1. Arrigo, K. R., **Lauer, J. A.**, Palm, A., Li, E., Lim, S. M., Mills, M. M., Proctor, C., Van Dijken, G. L., Prakash, M. "Composition of Microalgal Communities in the Chukchi and Northern Bering Sea". *Submitted to Elementa.* Nov. 2026.
+
+2. Proctor, C., Mills, M. M., Payne, C. M., **Lauer, J. A.**, Mordy, C. W., Van Dijken, G. L., Arrigo, K. R. "Photoacclimation Strategies of Under-Ice and Open Water Phytoplankton in the Chukchi Sea". *Submitted to Limnology and Oceanography.* Oct. 2026.
+
 ## In Preparation
 
-1. **Lauer, J. A.**, Mills, M. M., Monreal, P. J., Barrett, P. A., Buck, N. J., Davis, J. E., Van Dijken, G. L., Jenness, S. E., Walker, S., Baumberger, T., Bundy, R. M., Resing, J. A., Arrigo, K. R. "Addition of Hydrothermally-Influenced Subsurface Water Relieves Fe-Limitation in Surface Waters of the Australian-Antarctic Ridge". *In Preparation.*
+1. **Lauer, J. A.**, Monreal, P. J., Mills, M. M., Barrett, P. A., Buck, N. J., Davis, J. E., Van Dijken, G. L., Baumberger, T., Bundy, R. M., Resing, J. A., Arrigo, K. R. "Addition of Hydrothermally-Influenced Subsurface Water Relieves Fe-Limitation in Surface Waters of the Australian-Antarctic Ridge". *In Preparation.*
+
+2. **Lauer, J. A.**, Van Dijken, G. L., Baumberger, T., Bundy, R. M., Resing, J. A., Arrigo, K. R. "Phytoplankton Community Composition in the Northwest Ross Sea". *In Preparation.*
 
 ## Presentations
 
@@ -48,4 +56,4 @@ header:
 
 ---
 
-For a full academic record, see my [CV](/cv/) or download the [PDF]({{ site.baseurl }}/assets/images/JamesLauerCV.pdf).
+For a full academic record, see my [CV](/cv/) or download the [PDF]({{ site.baseurl }}/assets/JamesLauerCV.pdf).
