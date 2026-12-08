@@ -3,6 +3,8 @@ permalink: /
 title: "About"
 excerpt: "James Lauer"
 author_profile: true
+header:
+    image: /assets/images/albatrossIceberg-header.jpg
 ---
 
 I am a Ph.D. candidate in [Earth System Science](https://earth.stanford.edu/) at Stanford University, advised by [Kevin Arrigo](https://earth.stanford.edu/people/kevin-arrigo). My research focuses on polar marine biogeochemistry — how physical and chemical processes in the Arctic and Southern Oceans shape primary production and the export of organic carbon.

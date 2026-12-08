@@ -2,6 +2,8 @@
 permalink: /cv/
 title: "CV"
 author_profile: true
+header:
+    image: /assets/images/drone_ice-header.jpg
 ---
 
 [Download full CV (PDF)]({{ site.baseurl }}/assets/JamesLauerCV.pdf){: .btn .btn--primary}

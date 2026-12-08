@@ -57,7 +57,7 @@ plugins:
 
 author:
   name    : "James Lauer"
-  avatar  : "/assets/images/bio-photo.jpg"
+  avatar  : "/assets/images/bio-photo_small.jpeg"
   bio     : "Ph.D. Candidate, Earth System Science, Stanford University"
   location: "Stanford, CA"
   links:
